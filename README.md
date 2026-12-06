@@ -220,11 +220,13 @@ Hi there! 👋 I'm [Miguel A. Carlos Rojas](https://www.linkedin.com/in/miguelac
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Kevlin%20Henney&quote=The%20most%20powerful%20tool%20we%20have%20as%20developers%20is%20our%20ability%20to%20delete%20code.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=An%C3%B3nimo&quote=Un%20programador%20es%20alguien%20que%20resuelve%20problemas%20que%20ni%20siquiera%20sab%C3%ADa%20que%20ten%C3%ADa%20de%20formas%20que%20no%20entiende.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
