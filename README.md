@@ -232,11 +232,13 @@ Hi there! 👋 I'm [Miguel A. Carlos Rojas](https://www.linkedin.com/in/miguelac
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Rich%20Hickey&quote=La%20programaci%C3%B3n%20no%20se%20trata%20de%20escribir%2C%20se%20trata%20de%20pensar.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Antoine%20de%20Saint-Exup%C3%A9ry&quote=La%20perfecci%C3%B3n%20se%20logra%20cuando%20no%20hay%20nada%20m%C3%A1s%20que%20quitar.&theme=dark&bg_color=220a28&author_color=ffeb95&accent_color=c56a90">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
